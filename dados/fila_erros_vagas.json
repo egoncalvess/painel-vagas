@@ -10,9 +10,9 @@
   "link": "https://www.vagas.com.br/vagas/v2842941/engenheiro-a-de-manutencao-e-instalacoes-prediais-senior",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 15,
+  "tentativas": 16,
   "primeira_falha_em": "2026-11-18T22:57:40+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:36:43+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:57:04+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -26,9 +26,9 @@
   "link": "https://www.vagas.com.br/vagas/v2842256/engenheiro-de-planejamento",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 15,
+  "tentativas": 16,
   "primeira_falha_em": "2026-11-18T22:58:40+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:37:43+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:58:04+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -58,9 +58,9 @@
   "link": "https://www.vagas.com.br/vagas/v2841961/engenheiro-de-planejamento-de-mina-senior-belo-horizonte",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 15,
+  "tentativas": 16,
   "primeira_falha_em": "2026-11-18T23:00:40+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:38:44+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:59:04+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -90,9 +90,9 @@
   "link": "https://www.vagas.com.br/vagas/v2840086/mecanico-a-de-manutencao-industrial-iii-tornearia",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 15,
+  "tentativas": 16,
   "primeira_falha_em": "2026-11-18T23:02:41+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:39:44+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:00:05+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -122,9 +122,9 @@
   "link": "https://www.vagas.com.br/vagas/v2838077/engenheiro-civil-orcamentista",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 15,
+  "tentativas": 16,
   "primeira_falha_em": "2026-11-18T23:04:41+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:40:44+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:01:05+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -170,9 +170,9 @@
   "link": "https://www.vagas.com.br/vagas/v2843545/gerente-de-contrato",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 15,
+  "tentativas": 16,
   "primeira_falha_em": "2026-11-18T23:07:44+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:24:25+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:42:39+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -234,9 +234,9 @@
   "link": "https://www.vagas.com.br/vagas/v2843499/analista-em-projetos-processos-e-governanca-de-ti",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 15,
+  "tentativas": 16,
   "primeira_falha_em": "2026-11-18T23:11:47+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:46:51+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:07:11+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -250,9 +250,9 @@
   "link": "https://www.vagas.com.br/vagas/v2842526/coordenador-ahs-pmo",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 15,
+  "tentativas": 16,
   "primeira_falha_em": "2026-11-18T23:12:47+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:47:51+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:08:11+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -282,9 +282,9 @@
   "link": "https://www.vagas.com.br/vagas/v2842241/estagiario-de-engenharia-gestao-de-contratos-de-energia-barra-da-tijuca-rj",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 15,
+  "tentativas": 16,
   "primeira_falha_em": "2026-11-18T23:14:48+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:49:52+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:09:12+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -330,9 +330,9 @@
   "link": "https://www.vagas.com.br/vagas/v2841822/analista-de-relacionamento-com-o-cliente-junior-salvador-ba",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 15,
+  "tentativas": 16,
   "primeira_falha_em": "2026-11-18T23:17:49+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:50:53+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:10:13+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -394,9 +394,9 @@
   "link": "https://www.vagas.com.br/vagas/v2843292/analista-de-traducao-e-interpretacao-desenvolvimento-tecnico-de-projetos",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 15,
+  "tentativas": 16,
   "primeira_falha_em": "2026-11-18T23:21:51+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:26:25+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:44:40+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -442,9 +442,9 @@
   "link": "https://www.vagas.com.br/vagas/v2842392/gerente-administrativo-obras-ferroviarias-sp",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 15,
+  "tentativas": 16,
   "primeira_falha_em": "2026-11-18T23:24:54+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:02:00+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:21:18+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -458,9 +458,9 @@
   "link": "https://www.vagas.com.br/vagas/v2842300/analista-i-document-controller-documentacao-de-projetos",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 15,
+  "tentativas": 16,
   "primeira_falha_em": "2026-11-18T23:25:54+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:03:00+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:22:18+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -602,9 +602,9 @@
   "link": "https://www.vagas.com.br/vagas/v2843624/analista-de-custos",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 16,
+  "tentativas": 17,
   "primeira_falha_em": "2026-11-18T23:35:01+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:08:07+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:26:24+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -643,17 +643,17 @@
   "id": "erro-vagas-vaga-vagas-v2836169-analista-custos",
   "fonte": "Vagas.com.br",
   "tipo": "vaga",
-  "termo": "analista de custos",
+  "termo": "analista de projetos",
   "titulo": "Analista Custos",
   "empresa": "HFC Saúde",
   "local": "Piracicaba / SP",
   "link": "https://www.vagas.com.br/vagas/v2836169/analista-custos",
-  "erro": "",
-  "codigo_http": 200,
-  "tentativas": 7,
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 8,
   "primeira_falha_em": "2026-11-18T23:38:01+00:00",
-  "ultima_tentativa_em": "2026-11-24T13:55:02+00:00",
-  "status_fila": "resolvida"
+  "ultima_tentativa_em": "2026-12-01T10:11:15+00:00",
+  "status_fila": "esgotada"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2836840-engenheiro-de-automacao-e-sistemas-de-energia",
@@ -666,9 +666,9 @@
   "link": "https://www.vagas.com.br/vagas/v2836840/engenheiro-de-automacao-e-sistemas-de-energia",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 18,
+  "tentativas": 19,
   "primeira_falha_em": "2026-11-18T23:39:04+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:13:10+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:31:27+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -682,9 +682,9 @@
   "link": "https://www.vagas.com.br/vagas/v2842191/engenheiro-a-civil-dep-de-obras-lineares",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 18,
+  "tentativas": 19,
   "primeira_falha_em": "2026-11-18T23:40:04+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:14:11+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:32:28+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -698,9 +698,9 @@
   "link": "https://www.vagas.com.br/vagas/v2836365/engenheiro-a-eletricista",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 18,
+  "tentativas": 19,
   "primeira_falha_em": "2026-11-18T23:41:05+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:10:10+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:28:27+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -730,9 +730,9 @@
   "link": "https://www.vagas.com.br/vagas/v2843608/coordenador-a-de-performance-de-ativos-energia",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 19,
+  "tentativas": 20,
   "primeira_falha_em": "2026-11-18T23:43:08+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:25:25+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:43:39+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -762,9 +762,9 @@
   "link": "https://www.vagas.com.br/vagas/v2835699/pessoa-supervisora-de-manutencao-mecanica",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 19,
+  "tentativas": 20,
   "primeira_falha_em": "2026-11-18T23:45:08+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:44:40+00:00",
+  "ultima_tentativa_em": "2026-12-01T11:02:52+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -810,9 +810,9 @@
   "link": "https://www.vagas.com.br/vagas/v2835267/engenheiro-eletricista-pleno-vaga-extensiva-para-pessoas-com-deficiencia",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 19,
+  "tentativas": 20,
   "primeira_falha_em": "2026-11-18T23:48:13+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:17:20+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:35:36+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -842,9 +842,9 @@
   "link": "https://www.vagas.com.br/vagas/v2842697/projetista-de-instalacoes-eletricas-jr",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 19,
+  "tentativas": 20,
   "primeira_falha_em": "2026-11-18T23:50:17+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:23:24+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:41:39+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -890,9 +890,9 @@
   "link": "https://www.vagas.com.br/vagas/v2843008/eletricista-construcao-de-rede",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 19,
+  "tentativas": 20,
   "primeira_falha_em": "2026-11-18T23:53:17+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:27:25+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:45:40+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -906,9 +906,9 @@
   "link": "https://www.vagas.com.br/vagas/v2842521/planejador-a-manutencao-industrial-sr",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 19,
+  "tentativas": 20,
   "primeira_falha_em": "2026-11-18T23:54:17+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:28:25+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:46:40+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -922,9 +922,9 @@
   "link": "https://www.vagas.com.br/vagas/v2842592/tecnica-o-especializada-o-manutencao-vaga-afirmativa-para-mulheres",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 15,
+  "tentativas": 16,
   "primeira_falha_em": "2026-11-18T23:55:17+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:29:26+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:47:40+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1002,9 +1002,9 @@
   "link": "https://www.vagas.com.br/vagas/v2838033/gerente-de-contratos",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 19,
+  "tentativas": 20,
   "primeira_falha_em": "2026-11-19T00:00:21+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:32:29+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:51:43+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1050,9 +1050,9 @@
   "link": "https://www.vagas.com.br/vagas/v2836808/engenheiro-de-manutencao-de-frota",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 19,
+  "tentativas": 20,
   "primeira_falha_em": "2026-11-19T00:03:24+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:34:32+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:53:46+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1098,9 +1098,9 @@
   "link": "https://www.vagas.com.br/vagas/v2843627/mecanico-de-manutencao-iii",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 19,
+  "tentativas": 20,
   "primeira_falha_em": "2026-11-19T00:06:29+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:42:40+00:00",
+  "ultima_tentativa_em": "2026-12-01T11:00:52+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1146,9 +1146,9 @@
   "link": "https://www.vagas.com.br/vagas/v2842915/auxiliar-de-manutencao",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 19,
+  "tentativas": 20,
   "primeira_falha_em": "2026-11-19T00:09:30+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:45:40+00:00",
+  "ultima_tentativa_em": "2026-12-01T11:01:52+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1162,9 +1162,9 @@
   "link": "https://www.vagas.com.br/vagas/v2839937/auxiliar-de-manutencao",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 19,
+  "tentativas": 20,
   "primeira_falha_em": "2026-11-19T00:10:30+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:47:41+00:00",
+  "ultima_tentativa_em": "2026-12-01T11:03:52+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1178,9 +1178,9 @@
   "link": "https://www.vagas.com.br/vagas/v2842824/tecnico-planejamento-programacao-e-manutencao-i-vaga-afirmativa-para-pessoas-com-deficiencia-usina-manutencao",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 19,
+  "tentativas": 20,
   "primeira_falha_em": "2026-11-19T00:11:30+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:46:41+00:00",
+  "ultima_tentativa_em": "2026-12-01T11:04:52+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1338,9 +1338,9 @@
   "link": "https://www.vagas.com.br/vagas/v2785090/programa-de-entry-level-ey-negocios",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 19,
+  "tentativas": 20,
   "primeira_falha_em": "2026-11-19T00:21:35+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:53:47+00:00",
+  "ultima_tentativa_em": "2026-12-01T11:09:57+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1354,9 +1354,9 @@
   "link": "https://www.vagas.com.br/vagas/v2785114/programa-de-entry-level-ey-tecnologia",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 19,
+  "tentativas": 20,
   "primeira_falha_em": "2026-11-19T00:22:36+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:54:47+00:00",
+  "ultima_tentativa_em": "2026-12-01T11:10:57+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1370,9 +1370,9 @@
   "link": "https://www.vagas.com.br/vagas/v2785109/programa-de-entry-level-ey-negocios-exclusivo-pcd",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 19,
+  "tentativas": 20,
   "primeira_falha_em": "2026-11-19T00:23:36+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:55:47+00:00",
+  "ultima_tentativa_em": "2026-12-01T11:11:57+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1386,9 +1386,9 @@
   "link": "https://www.vagas.com.br/vagas/v2785123/programa-de-entry-level-ey-tecnologia-exclusivo-pcd",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 19,
+  "tentativas": 20,
   "primeira_falha_em": "2026-11-19T00:24:36+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:56:47+00:00",
+  "ultima_tentativa_em": "2026-12-01T11:12:57+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1432,12 +1432,12 @@
   "empresa": "FTD Educação",
   "local": "Salvador / BA",
   "link": "https://www.vagas.com.br/vagas/v2843862/analista-de-estrategia-comercial",
-  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-  "codigo_http": null,
+  "erro": "",
+  "codigo_http": 200,
   "tentativas": 12,
   "primeira_falha_em": "2026-11-19T02:46:06+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:23:36+00:00",
-  "status_fila": "esgotada"
+  "ultima_tentativa_em": "2026-12-01T09:39:58+00:00",
+  "status_fila": "resolvida"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2841897-analista-de-ticket-manager-salvador-ba",
@@ -1450,9 +1450,9 @@
   "link": "https://www.vagas.com.br/vagas/v2841897/analista-de-ticket-manager-salvador-ba",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 12,
+  "tentativas": 13,
   "primeira_falha_em": "2026-11-19T02:47:06+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:24:36+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:40:59+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1482,9 +1482,9 @@
   "link": "https://www.vagas.com.br/vagas/v2843773/analista-de-custos",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 15,
+  "tentativas": 16,
   "primeira_falha_em": "2026-11-19T02:49:08+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:07:07+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:25:24+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1546,9 +1546,9 @@
   "link": "https://www.vagas.com.br/vagas/v2843509/analista-ppcm-agricola-pl",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 12,
+  "tentativas": 13,
   "primeira_falha_em": "2026-11-19T02:53:09+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:35:36+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:55:49+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1578,9 +1578,9 @@
   "link": "https://www.vagas.com.br/vagas/v2842879/analista-de-planejamento-financeiro-junior-sao-paulo-sp",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 17,
+  "tentativas": 18,
   "primeira_falha_em": "2026-11-19T02:55:09+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:57:49+00:00",
+  "ultima_tentativa_em": "2026-12-01T11:16:00+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1626,9 +1626,9 @@
   "link": "https://www.vagas.com.br/vagas/v2843822/engenheiro-obras",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 17,
+  "tentativas": 18,
   "primeira_falha_em": "2026-11-19T02:58:12+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:34:43+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:55:04+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1658,9 +1658,9 @@
   "link": "https://www.vagas.com.br/vagas/v2843402/engenheiro-de-orcamento-infraestrutura",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 18,
+  "tentativas": 19,
   "primeira_falha_em": "2026-11-19T03:00:13+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:35:43+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:56:04+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1692,7 +1692,7 @@
   "codigo_http": 200,
   "tentativas": 15,
   "primeira_falha_em": "2026-11-19T03:02:14+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:42:46+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:02:06+00:00",
   "status_fila": "resolvida"
  },
  {
@@ -1708,7 +1708,7 @@
   "codigo_http": 200,
   "tentativas": 15,
   "primeira_falha_em": "2026-11-19T03:03:15+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:42:46+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:02:06+00:00",
   "status_fila": "resolvida"
  },
  {
@@ -1724,7 +1724,7 @@
   "codigo_http": 200,
   "tentativas": 15,
   "primeira_falha_em": "2026-11-19T03:04:15+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:42:46+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:02:06+00:00",
   "status_fila": "resolvida"
  },
  {
@@ -1754,9 +1754,9 @@
   "link": "https://www.vagas.com.br/vagas/v2843939/analista-de-controle-e-gestao-pleno-industrial",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 13,
+  "tentativas": 14,
   "primeira_falha_em": "2026-11-20T03:56:34+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:29:39+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:49:01+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1770,9 +1770,9 @@
   "link": "https://www.vagas.com.br/vagas/v2843941/analista-de-controle-e-gestao-pleno-corporativo",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 13,
+  "tentativas": 14,
   "primeira_falha_em": "2026-11-20T03:57:34+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:30:39+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:50:01+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1786,9 +1786,9 @@
   "link": "https://www.vagas.com.br/vagas/v2843940/analista-de-planejamento-senior",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 14,
+  "tentativas": 15,
   "primeira_falha_em": "2026-11-20T03:58:35+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:32:40+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:52:01+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1802,9 +1802,9 @@
   "link": "https://www.vagas.com.br/vagas/v2843972/analista-de-planejamento-junior",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 13,
+  "tentativas": 14,
   "primeira_falha_em": "2026-11-20T03:59:35+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:31:39+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:51:01+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1818,9 +1818,9 @@
   "link": "https://www.vagas.com.br/vagas/v2835470/engenheiro-civil-de-obras-e-montagens",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 17,
+  "tentativas": 18,
   "primeira_falha_em": "2026-11-20T04:09:40+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:42:44+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:02:05+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1882,9 +1882,9 @@
   "link": "https://www.vagas.com.br/vagas/v2844020/projetista-eletrico-senior",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 17,
+  "tentativas": 18,
   "primeira_falha_em": "2026-11-20T04:18:13+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:22:24+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:40:39+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -1912,12 +1912,12 @@
   "empresa": "Galvani Fertilizantes",
   "local": "Luís Eduardo Magalhães / BA",
   "link": "https://www.vagas.com.br/vagas/v2829499/engenheiro-producao-pl",
-  "erro": "",
-  "codigo_http": 200,
-  "tentativas": 12,
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 13,
   "primeira_falha_em": "2026-11-21T03:36:01+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:18:20+00:00",
-  "status_fila": "resolvida"
+  "ultima_tentativa_em": "2026-12-01T10:36:36+00:00",
+  "status_fila": "esgotada"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2843279-tecnico-de-ar-condicionado-jr",
@@ -1980,7 +1980,7 @@
   "codigo_http": 200,
   "tentativas": 5,
   "primeira_falha_em": "2026-11-22T02:25:36+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:33:32+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:52:46+00:00",
   "status_fila": "resolvida"
  },
  {
@@ -1994,9 +1994,9 @@
   "link": "https://www.vagas.com.br/vagas/v2842934/gerente-de-obras-e-construcao",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 13,
+  "tentativas": 14,
   "primeira_falha_em": "2026-11-24T06:42:28+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:59:59+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:20:18+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2010,9 +2010,9 @@
   "link": "https://www.vagas.com.br/vagas/v2843117/gerente-de-manutencao-industrial",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 13,
+  "tentativas": 14,
   "primeira_falha_em": "2026-11-24T06:43:28+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:33:29+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:52:43+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2074,9 +2074,9 @@
   "link": "https://www.vagas.com.br/vagas/v2839484/gerente-de-obras-e-infraestrutura",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 13,
+  "tentativas": 14,
   "primeira_falha_em": "2026-11-24T06:47:02+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:00:59+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:19:18+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2122,9 +2122,9 @@
   "link": "https://www.vagas.com.br/vagas/v2843118/gerente-de-projetos-de-energia",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 13,
+  "tentativas": 14,
   "primeira_falha_em": "2026-11-24T06:53:15+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:20:24+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:38:39+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2138,9 +2138,9 @@
   "link": "https://www.vagas.com.br/vagas/v2844250/analista-de-engenharia-de-produto-chicotes-eletricos-120713",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 13,
+  "tentativas": 14,
   "primeira_falha_em": "2026-11-24T06:54:18+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:06:06+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:24:24+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2154,9 +2154,9 @@
   "link": "https://www.vagas.com.br/vagas/v2842978/analista-de-controladoria-e-contratos-sr",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 13,
+  "tentativas": 14,
   "primeira_falha_em": "2026-11-24T06:55:18+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:37:36+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:56:49+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2170,9 +2170,9 @@
   "link": "https://www.vagas.com.br/vagas/v2838245/estagiario-de-engenharia-mecanica-projetos",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 13,
+  "tentativas": 14,
   "primeira_falha_em": "2026-11-24T06:56:21+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:12:10+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:30:27+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2186,9 +2186,9 @@
   "link": "https://www.vagas.com.br/vagas/v2834355/projetista-de-eletrica-senior",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 13,
+  "tentativas": 14,
   "primeira_falha_em": "2026-11-24T06:58:33+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:21:24+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:39:39+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2202,9 +2202,9 @@
   "link": "https://www.vagas.com.br/vagas/v2844359/analista-de-planejamento-sr-v028047",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 6,
+  "tentativas": 7,
   "primeira_falha_em": "2026-11-24T15:29:18+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:27:39+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:46:01+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2218,9 +2218,9 @@
   "link": "https://www.vagas.com.br/vagas/v2844362/analista-de-planejamento-pcd-028047-2",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 6,
+  "tentativas": 7,
   "primeira_falha_em": "2026-11-24T15:30:18+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:28:39+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:47:01+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2234,9 +2234,9 @@
   "link": "https://www.vagas.com.br/vagas/v2844400/assistente-de-pcm-planejamento-e-controle-da-manutencao",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 11,
+  "tentativas": 12,
   "primeira_falha_em": "2026-11-24T15:31:24+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:40:39+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:59:52+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2266,9 +2266,9 @@
   "link": "https://www.vagas.com.br/vagas/v2844364/fiscal-planejamento-pl-v028049",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 11,
+  "tentativas": 12,
   "primeira_falha_em": "2026-11-24T15:33:24+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:57:59+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:18:18+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2282,9 +2282,9 @@
   "link": "https://www.vagas.com.br/vagas/v2844444/assistente-de-facilities-manutencao-civil-e-predial",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 11,
+  "tentativas": 12,
   "primeira_falha_em": "2026-11-24T15:34:24+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:58:59+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:17:18+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2298,9 +2298,9 @@
   "link": "https://www.vagas.com.br/vagas/v2844361/gerente-de-projetos",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 11,
+  "tentativas": 12,
   "primeira_falha_em": "2026-11-24T15:35:27+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:44:51+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:06:11+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2330,9 +2330,9 @@
   "link": "https://www.vagas.com.br/vagas/v2844131/coordenador-confiabilidade-e-engenharia-de-manutencao",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 11,
+  "tentativas": 12,
   "primeira_falha_em": "2026-11-24T15:49:45+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:11:10+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:29:27+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2362,9 +2362,9 @@
   "link": "https://www.vagas.com.br/vagas/v2844405/analista-de-gestao-de-contratos-jr",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 12,
+  "tentativas": 13,
   "primeira_falha_em": "2026-11-24T15:53:00+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:31:29+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:50:43+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2378,9 +2378,9 @@
   "link": "https://www.vagas.com.br/vagas/v2844427/analista-custos-orcamento-jr",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 5,
+  "tentativas": 6,
   "primeira_falha_em": "2026-11-24T21:14:43+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:22:36+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:48:01+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2394,9 +2394,9 @@
   "link": "https://www.vagas.com.br/vagas/v2840486/eletricista-de-manutencao-pl",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 7,
+  "tentativas": 8,
   "primeira_falha_em": "2026-11-24T21:23:49+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:19:23+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:37:39+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2410,9 +2410,9 @@
   "link": "https://www.vagas.com.br/vagas/v2844507/especialista-de-pcm-cabreuva-sp",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 7,
+  "tentativas": 8,
   "primeira_falha_em": "2026-11-24T21:24:49+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:41:40+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:58:52+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2426,9 +2426,9 @@
   "link": "https://www.vagas.com.br/vagas/v2844450/analista-controle-qualidade-senior",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 7,
+  "tentativas": 8,
   "primeira_falha_em": "2026-11-24T21:26:55+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:52:55+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:14:15+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2442,9 +2442,9 @@
   "link": "https://www.vagas.com.br/vagas/v2844452/analista-controle-qualidade-junior",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 7,
+  "tentativas": 8,
   "primeira_falha_em": "2026-11-24T21:27:55+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:53:55+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:15:15+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2458,9 +2458,9 @@
   "link": "https://www.vagas.com.br/vagas/v2844491/supervisor-de-manutencao-utilidades",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 7,
+  "tentativas": 8,
   "primeira_falha_em": "2026-11-24T21:33:09+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:16:14+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:33:31+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2474,9 +2474,9 @@
   "link": "https://www.vagas.com.br/vagas/v2844534/gerente-de-contrato",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 7,
+  "tentativas": 8,
   "primeira_falha_em": "2026-11-24T22:09:53+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:30:29+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:49:43+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2568,12 +2568,12 @@
   "empresa": "bp bioenergy",
   "local": "Dourados / MS",
   "link": "https://www.vagas.com.br/vagas/v2844630/mecanico-manutencao-industrial-iii",
-  "erro": "",
-  "codigo_http": 200,
-  "tentativas": 3,
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 4,
   "primeira_falha_em": "2026-11-26T00:43:20+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:20:34+00:00",
-  "status_fila": "resolvida"
+  "ultima_tentativa_em": "2026-12-01T09:54:04+00:00",
+  "status_fila": "pendente"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844657-tecnico-controle-da-qualidade-jr",
@@ -2595,33 +2595,33 @@
   "id": "erro-vagas-vaga-vagas-v2844664-tecnico-de-planejamento-cantagalo-rj",
   "fonte": "Vagas.com.br",
   "tipo": "vaga",
-  "termo": "planejamento e controle",
+  "termo": "PCM",
   "titulo": "Técnico de Planejamento | Cantagalo - RJ",
   "empresa": "CSN CIMENTOS",
   "local": "Cantagalo / RJ",
   "link": "https://www.vagas.com.br/vagas/v2844664/tecnico-de-planejamento-cantagalo-rj",
-  "erro": "",
-  "codigo_http": 200,
-  "tentativas": 3,
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 4,
   "primeira_falha_em": "2026-11-26T01:00:25+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:20:34+00:00",
-  "status_fila": "resolvida"
+  "ultima_tentativa_em": "2026-12-01T10:57:52+00:00",
+  "status_fila": "pendente"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844645-coordenador-de-planejamento-camacari",
   "fonte": "Vagas.com.br",
   "tipo": "vaga",
-  "termo": "planejamento e controle",
+  "termo": "controle de obras",
   "titulo": "Coordenador de Planejamento | Camaçari",
   "empresa": "QPC",
   "local": "Camaçari / BA",
   "link": "https://www.vagas.com.br/vagas/v2844645/coordenador-de-planejamento-camacari",
-  "erro": "",
-  "codigo_http": 200,
-  "tentativas": 3,
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 4,
   "primeira_falha_em": "2026-11-26T01:01:25+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:20:34+00:00",
-  "status_fila": "resolvida"
+  "ultima_tentativa_em": "2026-12-01T10:16:18+00:00",
+  "status_fila": "pendente"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844673-supervisor-de-manutencao-de-usina",
@@ -2648,12 +2648,12 @@
   "empresa": "União Química Farmacêutica Nacional",
   "local": "Taboão da Serra / SP",
   "link": "https://www.vagas.com.br/vagas/v2844640/analista-de-projetos-sr",
-  "erro": "",
-  "codigo_http": 200,
-  "tentativas": 3,
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 4,
   "primeira_falha_em": "2026-11-26T01:15:32+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:20:35+00:00",
-  "status_fila": "resolvida"
+  "ultima_tentativa_em": "2026-12-01T10:13:15+00:00",
+  "status_fila": "pendente"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844669-analista-de-projetos-operacoes-de-rh",
@@ -2680,12 +2680,12 @@
   "empresa": "bp bioenergy",
   "local": "Ituiutaba / MG",
   "link": "https://www.vagas.com.br/vagas/v2844615/estagiaria-estagiario-superior-pcm-agricola",
-  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-  "codigo_http": null,
+  "erro": "",
+  "codigo_http": 200,
   "tentativas": 4,
   "primeira_falha_em": "2026-11-26T01:27:39+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:39:39+00:00",
-  "status_fila": "pendente"
+  "ultima_tentativa_em": "2026-12-01T09:39:58+00:00",
+  "status_fila": "resolvida"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844675-tecnico-de-planejamento-vaga-extensiva-para-pessoas-com-deficienc",
@@ -2696,12 +2696,12 @@
   "empresa": "Concremat",
   "local": "Belo Horizonte / MG",
   "link": "https://www.vagas.com.br/vagas/v2844675/tecnico-de-planejamento-vaga-extensiva-para-pessoas-com-deficiencia",
-  "erro": "",
-  "codigo_http": 200,
-  "tentativas": 4,
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 5,
   "primeira_falha_em": "2026-11-26T01:28:39+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:20:35+00:00",
-  "status_fila": "resolvida"
+  "ultima_tentativa_em": "2026-12-01T11:07:55+00:00",
+  "status_fila": "esgotada"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844707-analista-de-manutencao-i",
@@ -2712,12 +2712,12 @@
   "empresa": "Porto Sudeste Brasil",
   "local": "Itaguaí / RJ",
   "link": "https://www.vagas.com.br/vagas/v2844707/analista-de-manutencao-i",
-  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-  "codigo_http": null,
+  "erro": "",
+  "codigo_http": 200,
   "tentativas": 4,
   "primeira_falha_em": "2026-11-26T01:29:42+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:05:06+00:00",
-  "status_fila": "pendente"
+  "ultima_tentativa_em": "2026-12-01T09:39:58+00:00",
+  "status_fila": "resolvida"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844638-consultor-de-projetos-junior",
@@ -2746,9 +2746,9 @@
   "link": "https://www.vagas.com.br/vagas/v2844570/assistente-de-projetos",
   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
   "codigo_http": null,
-  "tentativas": 5,
+  "tentativas": 6,
   "primeira_falha_em": "2026-11-26T02:17:17+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:21:35+00:00",
+  "ultima_tentativa_em": "2026-12-01T11:14:59+00:00",
   "status_fila": "esgotada"
  },
  {
@@ -2760,28 +2760,28 @@
   "empresa": "FFM",
   "local": "São Paulo / SP",
   "link": "https://www.vagas.com.br/vagas/v2844566/analista-de-projetos-jr",
-  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-  "codigo_http": null,
+  "erro": "",
+  "codigo_http": 200,
   "tentativas": 3,
   "primeira_falha_em": "2026-11-26T03:55:22+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:51:55+00:00",
-  "status_fila": "pendente"
+  "ultima_tentativa_em": "2026-12-01T09:39:58+00:00",
+  "status_fila": "resolvida"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844735-inspetora-inspetor-manutencao-agricola",
   "fonte": "Vagas.com.br",
   "tipo": "vaga",
-  "termo": "planejador",
+  "termo": "planejamento de manutenção",
   "titulo": "Inspetora/ Inspetor Manutenção Agrícola",
   "empresa": "bp bioenergy",
   "local": "Edéia / GO",
   "link": "https://www.vagas.com.br/vagas/v2844735/inspetora-inspetor-manutencao-agricola",
-  "erro": "",
-  "codigo_http": 200,
-  "tentativas": 2,
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 3,
   "primeira_falha_em": "2026-11-27T04:07:17+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:20:32+00:00",
-  "status_fila": "resolvida"
+  "ultima_tentativa_em": "2026-12-01T11:06:55+00:00",
+  "status_fila": "pendente"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844839-assistente-social-projeto-temporario-sao-paulo-sp",
@@ -2808,12 +2808,12 @@
   "empresa": "Talent Group",
   "local": "Barueri / SP",
   "link": "https://www.vagas.com.br/vagas/v2844862/11424-analista-de-contratos-e-licitacoes-senior-saude",
-  "erro": "",
-  "codigo_http": 200,
-  "tentativas": 2,
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 3,
   "primeira_falha_em": "2026-11-27T04:10:20+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:20:33+00:00",
-  "status_fila": "resolvida"
+  "ultima_tentativa_em": "2026-12-01T10:23:24+00:00",
+  "status_fila": "pendente"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844809-estagio-em-engenharia-projetos-salvador",
@@ -2824,12 +2824,12 @@
   "empresa": "QPC",
   "local": "Salvador / BA",
   "link": "https://www.vagas.com.br/vagas/v2844809/estagio-em-engenharia-projetos-salvador",
-  "erro": "",
-  "codigo_http": 200,
-  "tentativas": 2,
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 3,
   "primeira_falha_em": "2026-11-27T04:14:22+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:20:33+00:00",
-  "status_fila": "resolvida"
+  "ultima_tentativa_em": "2026-12-01T10:27:26+00:00",
+  "status_fila": "pendente"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844265-estagiario-de-direito",
@@ -2844,7 +2844,7 @@
   "codigo_http": 200,
   "tentativas": 1,
   "primeira_falha_em": "2026-11-27T04:20:28+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:16:15+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:33:32+00:00",
   "status_fila": "resolvida"
  },
  {
@@ -2860,7 +2860,7 @@
   "codigo_http": 200,
   "tentativas": 1,
   "primeira_falha_em": "2026-11-27T04:21:28+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:16:15+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:33:32+00:00",
   "status_fila": "resolvida"
  },
  {
@@ -2872,12 +2872,12 @@
   "empresa": "bp bioenergy",
   "local": "Edéia / GO",
   "link": "https://www.vagas.com.br/vagas/v2844736/eletricista-instrumentista-iii",
-  "erro": "",
-  "codigo_http": 200,
-  "tentativas": 2,
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 3,
   "primeira_falha_em": "2026-11-27T04:24:32+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:20:33+00:00",
-  "status_fila": "resolvida"
+  "ultima_tentativa_em": "2026-12-01T10:34:36+00:00",
+  "status_fila": "pendente"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844821-analista-de-controle-da-qualidade-jr-hplc",
@@ -2888,12 +2888,12 @@
   "empresa": "Grupo SERES",
   "local": "Rio de Janeiro / RJ",
   "link": "https://www.vagas.com.br/vagas/v2844821/analista-de-controle-da-qualidade-jr-hplc",
-  "erro": "",
-  "codigo_http": 200,
-  "tentativas": 2,
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 3,
   "primeira_falha_em": "2026-11-27T05:03:56+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:20:33+00:00",
-  "status_fila": "resolvida"
+  "ultima_tentativa_em": "2026-12-01T11:13:59+00:00",
+  "status_fila": "pendente"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844986-analista-de-engenharia-planejamento-controle",
@@ -2904,12 +2904,12 @@
   "empresa": "Azevedo & Travassos S/A",
   "local": "São Paulo / SP",
   "link": "https://www.vagas.com.br/vagas/v2844986/analista-de-engenharia-planejamento-controle",
-  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-  "codigo_http": null,
+  "erro": "",
+  "codigo_http": 200,
   "tentativas": 2,
   "primeira_falha_em": "2026-11-28T03:11:19+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:25:38+00:00",
-  "status_fila": "pendente"
+  "ultima_tentativa_em": "2026-12-01T09:39:56+00:00",
+  "status_fila": "resolvida"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844869-analista-de-planejamento-digital-senior",
@@ -2920,12 +2920,12 @@
   "empresa": "Confidencial",
   "local": "São Paulo / SP",
   "link": "https://www.vagas.com.br/vagas/v2844869/analista-de-planejamento-digital-senior",
-  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-  "codigo_http": null,
+  "erro": "",
+  "codigo_http": 200,
   "tentativas": 2,
   "primeira_falha_em": "2026-11-28T03:12:19+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:26:38+00:00",
-  "status_fila": "pendente"
+  "ultima_tentativa_em": "2026-12-01T09:39:57+00:00",
+  "status_fila": "resolvida"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844990-banco-de-talentos-engenharia-de-projetos",
@@ -2936,12 +2936,12 @@
   "empresa": "Mineração Taboca S/A",
   "local": "Presidente Figueiredo / AM",
   "link": "https://www.vagas.com.br/vagas/v2844990/banco-de-talentos-engenharia-de-projetos",
-  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-  "codigo_http": null,
+  "erro": "",
+  "codigo_http": 200,
   "tentativas": 2,
   "primeira_falha_em": "2026-11-28T03:21:23+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:33:43+00:00",
-  "status_fila": "pendente"
+  "ultima_tentativa_em": "2026-12-01T09:39:57+00:00",
+  "status_fila": "resolvida"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844928-supervisor-de-facilities-planejamento-e-controle-de-manutencao-e-",
@@ -2952,12 +2952,12 @@
   "empresa": "Grupo Fleury",
   "local": "São Paulo / SP",
   "link": "https://www.vagas.com.br/vagas/v2844928/supervisor-de-facilities-planejamento-e-controle-de-manutencao-e-facilities",
-  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-  "codigo_http": null,
+  "erro": "",
+  "codigo_http": 200,
   "tentativas": 2,
   "primeira_falha_em": "2026-11-28T03:31:27+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:43:48+00:00",
-  "status_fila": "pendente"
+  "ultima_tentativa_em": "2026-12-01T09:39:57+00:00",
+  "status_fila": "resolvida"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2843783-analista-de-controladoria-junior-pmo",
@@ -2968,12 +2968,12 @@
   "empresa": "Confidencial",
   "local": "Curitiba / PR",
   "link": "https://www.vagas.com.br/vagas/v2843783/analista-de-controladoria-junior-pmo",
-  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-  "codigo_http": null,
+  "erro": "",
+  "codigo_http": 200,
   "tentativas": 2,
   "primeira_falha_em": "2026-11-28T03:33:30+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:45:51+00:00",
-  "status_fila": "pendente"
+  "ultima_tentativa_em": "2026-12-01T09:39:57+00:00",
+  "status_fila": "resolvida"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844948-inspetor-ambiental",
@@ -2984,12 +2984,12 @@
   "empresa": "Concremat",
   "local": "Salvador / BA",
   "link": "https://www.vagas.com.br/vagas/v2844948/inspetor-ambiental",
-  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-  "codigo_http": null,
+  "erro": "",
+  "codigo_http": 200,
   "tentativas": 2,
   "primeira_falha_em": "2026-11-28T03:43:36+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:56:57+00:00",
-  "status_fila": "pendente"
+  "ultima_tentativa_em": "2026-12-01T09:39:57+00:00",
+  "status_fila": "resolvida"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844942-supervisor-ambiental",
@@ -3000,12 +3000,12 @@
   "empresa": "Concremat",
   "local": "Salvador / BA",
   "link": "https://www.vagas.com.br/vagas/v2844942/supervisor-ambiental",
-  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-  "codigo_http": null,
+  "erro": "",
+  "codigo_http": 200,
   "tentativas": 2,
   "primeira_falha_em": "2026-11-28T03:44:36+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:55:57+00:00",
-  "status_fila": "pendente"
+  "ultima_tentativa_em": "2026-12-01T09:39:57+00:00",
+  "status_fila": "resolvida"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844991-supervisor-de-planejamento-de-mina",
@@ -3016,12 +3016,12 @@
   "empresa": "Mineração Taboca S/A",
   "local": "Presidente Figueiredo / AM",
   "link": "https://www.vagas.com.br/vagas/v2844991/supervisor-de-planejamento-de-mina",
-  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-  "codigo_http": null,
+  "erro": "",
+  "codigo_http": 200,
   "tentativas": 2,
   "primeira_falha_em": "2026-11-28T03:51:41+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:04:03+00:00",
-  "status_fila": "pendente"
+  "ultima_tentativa_em": "2026-12-01T09:39:57+00:00",
+  "status_fila": "resolvida"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844923-estagio-nivel-superior-engenharia-projetos",
@@ -3032,12 +3032,12 @@
   "empresa": "CSN SIDERURGIA",
   "local": "São Paulo / SP",
   "link": "https://www.vagas.com.br/vagas/v2844923/estagio-nivel-superior-engenharia-projetos",
-  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-  "codigo_http": null,
+  "erro": "",
+  "codigo_http": 200,
   "tentativas": 2,
   "primeira_falha_em": "2026-11-28T03:53:47+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:09:10+00:00",
-  "status_fila": "pendente"
+  "ultima_tentativa_em": "2026-12-01T09:39:57+00:00",
+  "status_fila": "resolvida"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844953-coordenador-de-meio-fisico",
@@ -3048,12 +3048,12 @@
   "empresa": "Concremat",
   "local": "Salvador / BA",
   "link": "https://www.vagas.com.br/vagas/v2844953/coordenador-de-meio-fisico",
-  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-  "codigo_http": null,
+  "erro": "",
+  "codigo_http": 200,
   "tentativas": 2,
   "primeira_falha_em": "2026-11-28T03:59:49+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:15:12+00:00",
-  "status_fila": "pendente"
+  "ultima_tentativa_em": "2026-12-01T09:39:58+00:00",
+  "status_fila": "resolvida"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2841193-eletricista-manutencao-agricola-i",
@@ -3080,27 +3080,219 @@
   "empresa": "CSN SIDERURGIA",
   "local": "Vargem Grande Paulista / SP",
   "link": "https://www.vagas.com.br/vagas/v2844897/tecnico-de-manutencao-mecanica-iii",
-  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-  "codigo_http": null,
+  "erro": "",
+  "codigo_http": 200,
   "tentativas": 2,
   "primeira_falha_em": "2026-11-28T04:23:14+00:00",
-  "ultima_tentativa_em": "2026-11-30T03:38:39+00:00",
-  "status_fila": "pendente"
+  "ultima_tentativa_em": "2026-12-01T09:39:58+00:00",
+  "status_fila": "resolvida"
  },
  {
   "id": "erro-vagas-vaga-vagas-v2844994-eletricista-ii",
   "fonte": "Vagas.com.br",
   "tipo": "vaga",
-  "termo": "planejador",
+  "termo": "planejamento de manutenção",
   "titulo": "Eletricista II",
   "empresa": "Klabin",
   "local": "Feira de Santana / BA",
   "link": "https://www.vagas.com.br/vagas/v2844994/eletricista-ii",
-  "erro": "",
-  "codigo_http": 200,
-  "tentativas": 1,
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 2,
   "primeira_falha_em": "2026-11-29T02:30:55+00:00",
-  "ultima_tentativa_em": "2026-11-30T02:20:32+00:00",
-  "status_fila": "resolvida"
+  "ultima_tentativa_em": "2026-12-01T11:05:55+00:00",
+  "status_fila": "pendente"
+ },
+ {
+  "id": "erro-vagas-vaga-vagas-v2845061-analista-de-engenharia-planejamento-custos",
+  "fonte": "Vagas.com.br",
+  "tipo": "vaga",
+  "termo": "analista de planejamento",
+  "titulo": "Analista de Engenharia - Planejamento & Custos",
+  "empresa": "Azevedo & Travassos S/A",
+  "local": "São Paulo / SP",
+  "link": "https://www.vagas.com.br/vagas/v2845061/analista-de-engenharia-planejamento-custos",
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 1,
+  "primeira_falha_em": "2026-12-01T09:42:00+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:42:00+00:00",
+  "status_fila": "pendente"
+ },
+ {
+  "id": "erro-vagas-vaga-vagas-v2845140-analista-de-planejamento-e-controle-de-producao-senior",
+  "fonte": "Vagas.com.br",
+  "tipo": "vaga",
+  "termo": "analista de planejamento",
+  "titulo": "Analista de Planejamento e Controle de Produção Sênior",
+  "empresa": "Widi Care",
+  "local": "Rio de Janeiro / RJ",
+  "link": "https://www.vagas.com.br/vagas/v2845140/analista-de-planejamento-e-controle-de-producao-senior",
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 1,
+  "primeira_falha_em": "2026-12-01T09:43:00+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:43:00+00:00",
+  "status_fila": "pendente"
+ },
+ {
+  "id": "erro-vagas-vaga-vagas-v2845053-analista-especialista-de-planejamento-de-demanda-s-op-121797",
+  "fonte": "Vagas.com.br",
+  "tipo": "vaga",
+  "termo": "analista de planejamento",
+  "titulo": "Analista Especialista de Planejamento de Demanda S&op - 121797",
+  "empresa": "Confidencial",
+  "local": "São Paulo / SP",
+  "link": "https://www.vagas.com.br/vagas/v2845053/analista-especialista-de-planejamento-de-demanda-s-op-121797",
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 1,
+  "primeira_falha_em": "2026-12-01T09:44:00+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:44:00+00:00",
+  "status_fila": "pendente"
+ },
+ {
+  "id": "erro-vagas-vaga-vagas-v2845181-analista-de-planejamento-de-compras-pl",
+  "fonte": "Vagas.com.br",
+  "tipo": "vaga",
+  "termo": "analista de planejamento",
+  "titulo": "Analista de Planejamento de Compras Pl",
+  "empresa": "State Grid Brazil Holding",
+  "local": "Rio de Janeiro / RJ",
+  "link": "https://www.vagas.com.br/vagas/v2845181/analista-de-planejamento-de-compras-pl",
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 1,
+  "primeira_falha_em": "2026-12-01T09:45:01+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:45:01+00:00",
+  "status_fila": "pendente"
+ },
+ {
+  "id": "erro-vagas-vaga-vagas-v2845184-engenheiro-de-projetos",
+  "fonte": "Vagas.com.br",
+  "tipo": "vaga",
+  "termo": "engenheiro de planejamento",
+  "titulo": "Engenheiro de Projetos",
+  "empresa": "Seagems",
+  "local": "Rio de Janeiro / RJ",
+  "link": "https://www.vagas.com.br/vagas/v2845184/engenheiro-de-projetos",
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 1,
+  "primeira_falha_em": "2026-12-01T09:53:04+00:00",
+  "ultima_tentativa_em": "2026-12-01T09:53:04+00:00",
+  "status_fila": "pendente"
+ },
+ {
+  "id": "erro-vagas-vaga-vagas-v2845116-tecnico-de-manutencao-i-pirituba-sp",
+  "fonte": "Vagas.com.br",
+  "tipo": "vaga",
+  "termo": "planejamento e controle",
+  "titulo": "Técnico de Manutenção I - Pirituba, SP",
+  "empresa": "Adecco",
+  "local": "São Paulo / SP",
+  "link": "https://www.vagas.com.br/vagas/v2845116/tecnico-de-manutencao-i-pirituba-sp",
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 1,
+  "primeira_falha_em": "2026-12-01T10:03:08+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:03:08+00:00",
+  "status_fila": "pendente"
+ },
+ {
+  "id": "erro-vagas-vaga-vagas-v2832990-planejador-manutencao",
+  "fonte": "Vagas.com.br",
+  "tipo": "vaga",
+  "termo": "planejamento e controle",
+  "titulo": "Planejador Manutenção",
+  "empresa": "Confidencial",
+  "local": "Localização não informada",
+  "link": "https://www.vagas.com.br/vagas/v2832990/planejador-manutencao",
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 1,
+  "primeira_falha_em": "2026-12-01T10:04:08+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:04:08+00:00",
+  "status_fila": "pendente"
+ },
+ {
+  "id": "erro-vagas-vaga-vagas-v2845191-estagio-em-planejamento-financeiro",
+  "fonte": "Vagas.com.br",
+  "tipo": "vaga",
+  "termo": "planejamento e controle",
+  "titulo": "Estágio em Planejamento Financeiro",
+  "empresa": "DP World Santos",
+  "local": "Santos / SP",
+  "link": "https://www.vagas.com.br/vagas/v2845191/estagio-em-planejamento-financeiro",
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 1,
+  "primeira_falha_em": "2026-12-01T10:05:08+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:05:08+00:00",
+  "status_fila": "pendente"
+ },
+ {
+  "id": "erro-vagas-vaga-vagas-v2845143-analista-de-controles-internos-senior-119192",
+  "fonte": "Vagas.com.br",
+  "tipo": "vaga",
+  "termo": "analista de projetos",
+  "titulo": "Analista de Controles Internos Sênior - 119192",
+  "empresa": "Confidencial",
+  "local": "São Paulo / SP",
+  "link": "https://www.vagas.com.br/vagas/v2845143/analista-de-controles-internos-senior-119192",
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 1,
+  "primeira_falha_em": "2026-12-01T10:12:15+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:12:15+00:00",
+  "status_fila": "pendente"
+ },
+ {
+  "id": "erro-vagas-vaga-vagas-v2845065-analista-de-apoio-a-gestao-contratos-licitacoes-e-operacoes",
+  "fonte": "Vagas.com.br",
+  "tipo": "vaga",
+  "termo": "gerente de contrato",
+  "titulo": "Analista de Apoio à Gestão — Contratos, Licitações e Operações",
+  "empresa": "EMPRESA RAMO DE ILUMINACAO PUBLICA",
+  "local": "Belo Horizonte / MG",
+  "link": "https://www.vagas.com.br/vagas/v2845065/analista-de-apoio-a-gestao-contratos-licitacoes-e-operacoes",
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 1,
+  "primeira_falha_em": "2026-12-01T10:48:43+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:48:43+00:00",
+  "status_fila": "pendente"
+ },
+ {
+  "id": "erro-vagas-vaga-vagas-v2845030-analista-de-controle-de-qualidade-pl-fisico-quimico",
+  "fonte": "Vagas.com.br",
+  "tipo": "vaga",
+  "termo": "analista de manutenção",
+  "titulo": "Analista de Controle de Qualidade Pl - Fisico Quimico",
+  "empresa": "União Química Farmacêutica Nacional S/A",
+  "local": "Taboão da Serra / SP",
+  "link": "https://www.vagas.com.br/vagas/v2845030/analista-de-controle-de-qualidade-pl-fisico-quimico",
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 1,
+  "primeira_falha_em": "2026-12-01T10:54:49+00:00",
+  "ultima_tentativa_em": "2026-12-01T10:54:49+00:00",
+  "status_fila": "pendente"
+ },
+ {
+  "id": "erro-vagas-vaga-vagas-v2844671-planejador-de-manutencao-industrial-pl",
+  "fonte": "Vagas.com.br",
+  "tipo": "vaga",
+  "termo": "planejamento de manutenção",
+  "titulo": "Planejador de Manutenção Industrial Pl",
+  "empresa": "Confidencial",
+  "local": "Rio de Janeiro / RJ",
+  "link": "https://www.vagas.com.br/vagas/v2844671/planejador-de-manutencao-industrial-pl",
+  "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+  "codigo_http": null,
+  "tentativas": 1,
+  "primeira_falha_em": "2026-12-01T11:08:56+00:00",
+  "ultima_tentativa_em": "2026-12-01T11:08:56+00:00",
+  "status_fila": "pendente"
  }
 ]
