@@ -1,14 +1,14 @@
 {
- "atualizado_em": "2026-12-08T08:59+00:00",
+ "atualizado_em": "2026-12-09T06:48+00:00",
  "fontes": {
   "Gupy": {
-   "lidas": 3479,
+   "lidas": 3512,
    "novas": 0,
    "ja_no_painel": 3,
-   "ja_vistas": 3356,
+   "ja_vistas": 3434,
    "descartes": {
-    "fora da área": 107,
-    "Descartada (modalidade)": 13
+    "fora da área": 68,
+    "Descartada (modalidade)": 7
    },
    "falhas": 0,
    "erros": [],
@@ -28,42 +28,46 @@
    ]
   },
   "Sólides": {
-   "lidas": 248,
+   "lidas": 247,
    "novas": 0,
    "ja_no_painel": 3,
-   "ja_vistas": 239,
+   "ja_vistas": 240,
    "descartes": {
-    "fora da área": 6
+    "fora da área": 3,
+    "Descartada (modalidade)": 1
    },
    "falhas": 0,
    "erros": []
   },
   "Empregos.com.br": {
-   "lidas": 258,
+   "lidas": 275,
    "novas": 0,
    "ja_no_painel": 2,
-   "ja_vistas": 250,
+   "ja_vistas": 247,
    "descartes": {
-    "fora da área": 6
+    "fora da área": 24,
+    "Descartada (modalidade)": 2
    },
    "falhas": 0,
    "erros": []
   },
   "Vagas.com.br": {
-   "lidas": 313,
+   "lidas": 326,
    "novas": 0,
    "ja_no_painel": 0,
-   "ja_vistas": 238,
+   "ja_vistas": 259,
    "descartes": {
-    "fora da área": 75
+    "fora da área": 59,
+    "Descartada (modalidade)": 6,
+    "Descartada (fora do Brasil)": 2
    },
-   "falhas": 91,
+   "falhas": 84,
    "erros": [
-    "Vagas.com.br vaga https://www.vagas.com.br/vagas/v2845214/analista-de-produto-chicotes-eletricos sem resposta",
-    "Vagas.com.br vaga https://www.vagas.com.br/vagas/v2845296/analista-de-planejamento-de-producao sem resposta",
-    "Vagas.com.br vaga https://www.vagas.com.br/vagas/v2845227/analista-de-remuneracao-orcamento-e-planejamento-de-rh sem resposta"
+    "Vagas.com.br vaga https://www.vagas.com.br/vagas/v2846169/gestor-de-projetos-sp sem resposta",
+    "Vagas.com.br vaga https://www.vagas.com.br/vagas/v2845996/gerente-de-projeto-ato-brasil sem resposta",
+    "Vagas.com.br vaga https://www.vagas.com.br/vagas/v2845993/controle-de-documentos-ato-brasil sem resposta"
    ],
-   "fila_erros_pendentes": 48
+   "fila_erros_pendentes": 44
   },
   "Indeed": {
    "lidas": 0,
@@ -78,14 +82,13 @@
    ]
   },
   "Catho": {
-   "lidas": 289,
-   "novas": 1,
-   "ja_no_painel": 6,
-   "ja_vistas": 265,
+   "lidas": 290,
+   "novas": 0,
+   "ja_no_painel": 7,
+   "ja_vistas": 263,
    "descartes": {
-    "fora da área": 11,
-    "Descartada (fora do Brasil)": 5,
-    "Descartada (anúncio antigo)": 1
+    "fora da área": 16,
+    "Descartada (fora do Brasil)": 4
    },
    "falhas": 0,
    "erros": [],
@@ -129,18 +132,18 @@
    "erros": []
   },
   "LinkedIn": {
-   "lidas": 127,
+   "lidas": 281,
    "novas": 2,
-   "ja_no_painel": 11,
-   "ja_vistas": 106,
+   "ja_no_painel": 22,
+   "ja_vistas": 241,
    "descartes": {
-    "fora da área": 8
+    "fora da área": 14,
+    "Descartada (fora do Brasil)": 2
    },
-   "falhas": 25,
+   "falhas": 2,
    "erros": [
     "LinkedIn analista de planejamento 3 sem resposta",
-    "LinkedIn engenheiro de planejamento 2 sem resposta",
-    "LinkedIn engenheiro de planejamento 3 sem resposta"
+    "LinkedIn engenheiro de projetos 2 sem resposta"
    ]
   }
  },
@@ -530,67 +533,67 @@
    "status_fila": "pendente"
   },
   {
-   "id": "erro-vagas-vaga-vagas-v2845293-analista-de-transporte-pleno",
-   "fonte": "Vagas.com.br",
-   "tipo": "vaga",
-   "termo": "analista de planejamento",
-   "titulo": "Analista de Transporte Pleno",
-   "empresa": "J&T Express",
-   "local": "Salvador / BA",
-   "link": "https://www.vagas.com.br/vagas/v2845293/analista-de-transporte-pleno",
-   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-   "codigo_http": null,
-   "tentativas": 4,
-   "primeira_falha_em": "2026-12-02T16:39:45+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:13:18+00:00",
-   "status_fila": "pendente"
-  },
-  {
-   "id": "erro-vagas-vaga-vagas-v2845721-coordenador-de-projetos",
-   "fonte": "Vagas.com.br",
-   "tipo": "vaga",
-   "termo": "coordenador de projetos",
-   "titulo": "Coordenador de Projetos",
-   "empresa": "Senac RJ",
-   "local": "Rio de Janeiro / RJ",
-   "link": "https://www.vagas.com.br/vagas/v2845721/coordenador-de-projetos",
-   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-   "codigo_http": null,
-   "tentativas": 4,
-   "primeira_falha_em": "2026-12-03T21:55:15+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:53:49+00:00",
-   "status_fila": "pendente"
-  },
-  {
-   "id": "erro-vagas-vaga-vagas-v2841512-tecnico-a-de-manutencao",
+   "id": "erro-vagas-vaga-vagas-v2845506-eletricista-de-manutencao",
    "fonte": "Vagas.com.br",
    "tipo": "vaga",
    "termo": "projetos elétricos",
-   "titulo": "Técnico(a) de Manutenção",
-   "empresa": "Hospital IGESP",
-   "local": "São Paulo / SP",
-   "link": "https://www.vagas.com.br/vagas/v2841512/tecnico-a-de-manutencao",
+   "titulo": "Eletricista de Manutenção",
+   "empresa": "Hospital da Baleia",
+   "local": "Belo Horizonte / MG",
+   "link": "https://www.vagas.com.br/vagas/v2845506/eletricista-de-manutencao",
    "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
    "codigo_http": null,
    "tentativas": 4,
-   "primeira_falha_em": "2026-12-03T21:56:18+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:59:57+00:00",
+   "primeira_falha_em": "2026-12-02T17:29:30+00:00",
+   "ultima_tentativa_em": "2026-12-09T06:09:09+00:00",
    "status_fila": "pendente"
   },
   {
-   "id": "erro-vagas-vaga-vagas-v2845687-estagio-de-manutencao-e-engenharia",
+   "id": "erro-vagas-vaga-vagas-v2845766-analista-de-planejamento-especialista-vaga-extensiva-para-pessoas",
    "fonte": "Vagas.com.br",
    "tipo": "vaga",
-   "termo": "engenheiro de manutenção",
-   "titulo": "Estágio de Manutenção e Engenharia",
-   "empresa": "LUKSNOVA",
-   "local": "São Bernardo do Campo / SP",
-   "link": "https://www.vagas.com.br/vagas/v2845687/estagio-de-manutencao-e-engenharia",
+   "termo": "analista de planejamento",
+   "titulo": "Analista de Planejamento Especialista - (Vaga Extensiva para Pessoas com Deficiência)",
+   "empresa": "Concremat",
+   "local": "Vitória / ES",
+   "link": "https://www.vagas.com.br/vagas/v2845766/analista-de-planejamento-especialista-vaga-extensiva-para-pessoas-com-deficiencia",
    "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
    "codigo_http": null,
    "tentativas": 4,
-   "primeira_falha_em": "2026-12-03T22:08:30+00:00",
-   "ultima_tentativa_em": "2026-12-08T08:07:03+00:00",
+   "primeira_falha_em": "2026-12-03T21:07:44+00:00",
+   "ultima_tentativa_em": "2026-12-09T05:25:32+00:00",
+   "status_fila": "pendente"
+  },
+  {
+   "id": "erro-vagas-vaga-vagas-v2845761-analista-de-projetos-senior",
+   "fonte": "Vagas.com.br",
+   "tipo": "vaga",
+   "termo": "analista de planejamento",
+   "titulo": "Analista de Projetos Sênior",
+   "empresa": "União Química Farmacêutica Nacional S/A",
+   "local": "São Paulo / SP",
+   "link": "https://www.vagas.com.br/vagas/v2845761/analista-de-projetos-senior",
+   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+   "codigo_http": null,
+   "tentativas": 4,
+   "primeira_falha_em": "2026-12-03T21:08:45+00:00",
+   "ultima_tentativa_em": "2026-12-09T05:24:32+00:00",
+   "status_fila": "pendente"
+  },
+  {
+   "id": "erro-vagas-vaga-vagas-v2845676-coordenador-de-manutencao",
+   "fonte": "Vagas.com.br",
+   "tipo": "vaga",
+   "termo": "PCM",
+   "titulo": "Coordenador de Manutenção",
+   "empresa": "Tradimaq SA",
+   "local": "Cubatão / SP",
+   "link": "https://www.vagas.com.br/vagas/v2845676/coordenador-de-manutencao",
+   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+   "codigo_http": null,
+   "tentativas": 4,
+   "primeira_falha_em": "2026-12-03T21:26:52+00:00",
+   "ultima_tentativa_em": "2026-12-09T06:23:21+00:00",
    "status_fila": "pendente"
   },
   {
@@ -604,249 +607,89 @@
    "link": "https://www.vagas.com.br/vagas/v2845782/analista-de-atendimento-biomedico-rt-diagnoson-a",
    "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
    "codigo_http": null,
-   "tentativas": 3,
+   "tentativas": 4,
    "primeira_falha_em": "2026-12-04T10:46:08+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:12:18+00:00",
+   "ultima_tentativa_em": "2026-12-09T05:18:29+00:00",
    "status_fila": "pendente"
   },
   {
-   "id": "erro-vagas-vaga-vagas-v2846140-analista-de-marketing",
+   "id": "erro-vagas-vaga-vagas-v2845831-analista-de-projetos-corporativos-pl",
    "fonte": "Vagas.com.br",
    "tipo": "vaga",
-   "termo": "analista de planejamento",
-   "titulo": "Analista de Marketing",
-   "empresa": "Confidencial",
-   "local": "Salvador / BA",
-   "link": "https://www.vagas.com.br/vagas/v2846140/analista-de-marketing",
-   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-   "codigo_http": null,
-   "tentativas": 1,
-   "primeira_falha_em": "2026-12-08T07:11:18+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:11:18+00:00",
-   "status_fila": "pendente"
-  },
-  {
-   "id": "erro-vagas-vaga-vagas-v2846014-planejador-manutencao-industrial-sr",
-   "fonte": "Vagas.com.br",
-   "tipo": "vaga",
-   "termo": "engenheiro de planejamento",
-   "titulo": "Planejador Manutenção Industrial Sr",
-   "empresa": "bp bioenergy",
-   "local": "Pedro Afonso / TO",
-   "link": "https://www.vagas.com.br/vagas/v2846014/planejador-manutencao-industrial-sr",
-   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-   "codigo_http": null,
-   "tentativas": 1,
-   "primeira_falha_em": "2026-12-08T07:15:23+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:15:23+00:00",
-   "status_fila": "pendente"
-  },
-  {
-   "id": "erro-vagas-vaga-vagas-v2846198-gerente-de-manutencao",
-   "fonte": "Vagas.com.br",
-   "tipo": "vaga",
-   "termo": "planejamento e controle",
-   "titulo": "Gerente de Manutenção",
-   "empresa": "Porto do Açu",
-   "local": "São João da Barra / RJ",
-   "link": "https://www.vagas.com.br/vagas/v2846198/gerente-de-manutencao",
-   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-   "codigo_http": null,
-   "tentativas": 1,
-   "primeira_falha_em": "2026-12-08T07:25:27+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:25:27+00:00",
-   "status_fila": "pendente"
-  },
-  {
-   "id": "erro-vagas-vaga-vagas-v2846037-coordenador-de-contrato-vaga-extensiva-para-pessoas-com-deficienc",
-   "fonte": "Vagas.com.br",
-   "tipo": "vaga",
-   "termo": "planejamento e controle",
-   "titulo": "Coordenador de Contrato (VAGA Extensiva para Pessoas com Deficiência)",
-   "empresa": "Concremat",
+   "termo": "PMO",
+   "titulo": "Analista de Projetos Corporativos Pl",
+   "empresa": "Marjan Farma",
    "local": "São Paulo / SP",
-   "link": "https://www.vagas.com.br/vagas/v2846037/coordenador-de-contrato-vaga-extensiva-para-pessoas-com-deficiencia",
+   "link": "https://www.vagas.com.br/vagas/v2845831/analista-de-projetos-corporativos-pl",
    "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
    "codigo_http": null,
-   "tentativas": 1,
-   "primeira_falha_em": "2026-12-08T07:26:27+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:26:27+00:00",
+   "tentativas": 3,
+   "primeira_falha_em": "2026-12-05T03:17:08+00:00",
+   "ultima_tentativa_em": "2026-12-09T05:38:41+00:00",
    "status_fila": "pendente"
   },
   {
-   "id": "erro-vagas-vaga-vagas-v2846007-especialista-manutencao-grandes-paradas-pedro-leopoldo-mg",
-   "fonte": "Vagas.com.br",
-   "tipo": "vaga",
-   "termo": "planejamento e controle",
-   "titulo": "Especialista Manutenção ( Grandes Paradas) - Pedro Leopoldo/MG",
-   "empresa": "InterCement Brasil S.A",
-   "local": "Pedro Leopoldo / MG",
-   "link": "https://www.vagas.com.br/vagas/v2846007/especialista-manutencao-grandes-paradas-pedro-leopoldo-mg",
-   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-   "codigo_http": null,
-   "tentativas": 1,
-   "primeira_falha_em": "2026-12-08T07:27:27+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:27:27+00:00",
-   "status_fila": "pendente"
-  },
-  {
-   "id": "erro-vagas-vaga-vagas-v2846188-analista-de-orcamento",
-   "fonte": "Vagas.com.br",
-   "tipo": "vaga",
-   "termo": "analista de projetos",
-   "titulo": "Analista de Orçamento",
-   "empresa": "Pactual Assessoria em Recursos Humanos",
-   "local": "Betim / MG",
-   "link": "https://www.vagas.com.br/vagas/v2846188/analista-de-orcamento",
-   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-   "codigo_http": null,
-   "tentativas": 1,
-   "primeira_falha_em": "2026-12-08T07:32:33+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:32:33+00:00",
-   "status_fila": "pendente"
-  },
-  {
-   "id": "erro-vagas-vaga-vagas-v2845997-analista-de-gestao-de-contratos-senior-ato-brasil",
-   "fonte": "Vagas.com.br",
-   "tipo": "vaga",
-   "termo": "analista de projetos",
-   "titulo": "Analista de Gestão de Contratos Sênior (Ato) - Brasil",
-   "empresa": "Confidencial",
-   "local": "Localização não informada",
-   "link": "https://www.vagas.com.br/vagas/v2845997/analista-de-gestao-de-contratos-senior-ato-brasil",
-   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-   "codigo_http": null,
-   "tentativas": 1,
-   "primeira_falha_em": "2026-12-08T07:33:33+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:33:33+00:00",
-   "status_fila": "pendente"
-  },
-  {
-   "id": "erro-vagas-vaga-vagas-v2845928-analista-de-controles-internos-pleno-senior-bilingue",
-   "fonte": "Vagas.com.br",
-   "tipo": "vaga",
-   "termo": "analista de projetos",
-   "titulo": "Analista de Controles Internos Pleno/Sênior  (Bilíngue)",
-   "empresa": "J&T Express",
-   "local": "São Paulo / SP",
-   "link": "https://www.vagas.com.br/vagas/v2845928/analista-de-controles-internos-pleno-senior-bilingue",
-   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-   "codigo_http": null,
-   "tentativas": 1,
-   "primeira_falha_em": "2026-12-08T07:34:33+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:34:33+00:00",
-   "status_fila": "pendente"
-  },
-  {
-   "id": "erro-vagas-vaga-vagas-v2844942-supervisor-ambiental-vaga-inclusiva-para-pcds",
+   "id": "erro-vagas-vaga-vagas-v2845832-fiscal-obras-mr-i-v028140",
    "fonte": "Vagas.com.br",
    "tipo": "vaga",
    "termo": "controle de obras",
-   "titulo": "Supervisor Ambiental - Vaga Inclusiva para Pcds",
-   "empresa": "Concremat",
-   "local": "Salvador / BA",
-   "link": "https://www.vagas.com.br/vagas/v2844942/supervisor-ambiental-vaga-inclusiva-para-pcds",
+   "titulo": "Fiscal Obras Mr I  V028140",
+   "empresa": "Lyon Engenharia",
+   "local": "Canaã dos Carajás / PA",
+   "link": "https://www.vagas.com.br/vagas/v2845832/fiscal-obras-mr-i-v028140",
    "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
    "codigo_http": null,
-   "tentativas": 1,
-   "primeira_falha_em": "2026-12-08T07:35:34+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:35:34+00:00",
+   "tentativas": 3,
+   "primeira_falha_em": "2026-12-05T03:29:16+00:00",
+   "ultima_tentativa_em": "2026-12-09T05:44:47+00:00",
    "status_fila": "pendente"
   },
   {
-   "id": "erro-vagas-vaga-vagas-v2844941-coordenador-tecnico-ambiental-vaga-inclusiva-para-pcds",
+   "id": "erro-vagas-vaga-vagas-v2845844-fiscal-de-obras-028138",
    "fonte": "Vagas.com.br",
    "tipo": "vaga",
    "termo": "controle de obras",
-   "titulo": "Coordenador Técnico Ambiental - Vaga Inclusiva para Pcds",
-   "empresa": "Concremat",
-   "local": "Salvador / BA",
-   "link": "https://www.vagas.com.br/vagas/v2844941/coordenador-tecnico-ambiental-vaga-inclusiva-para-pcds",
+   "titulo": "Fiscal de Obras 028138",
+   "empresa": "Lyon Engenharia",
+   "local": "Canaã dos Carajás / PA",
+   "link": "https://www.vagas.com.br/vagas/v2845844/fiscal-de-obras-028138",
    "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
    "codigo_http": null,
-   "tentativas": 1,
-   "primeira_falha_em": "2026-12-08T07:36:34+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:36:34+00:00",
+   "tentativas": 3,
+   "primeira_falha_em": "2026-12-05T03:30:16+00:00",
+   "ultima_tentativa_em": "2026-12-09T05:45:47+00:00",
    "status_fila": "pendente"
   },
   {
-   "id": "erro-vagas-vaga-vagas-v2844948-inspetor-ambiental-vaga-inclusiva-para-pcds",
+   "id": "erro-vagas-vaga-vagas-v2845797-eletricista-i",
    "fonte": "Vagas.com.br",
    "tipo": "vaga",
-   "termo": "controle de obras",
-   "titulo": "Inspetor Ambiental - Vaga Inclusiva para Pcds",
-   "empresa": "Concremat",
-   "local": "Salvador / BA",
-   "link": "https://www.vagas.com.br/vagas/v2844948/inspetor-ambiental-vaga-inclusiva-para-pcds",
+   "termo": "projetos elétricos",
+   "titulo": "Eletricista I",
+   "empresa": "União Química Farmacêutica Nacional S/A",
+   "local": "Taboão da Serra / SP",
+   "link": "https://www.vagas.com.br/vagas/v2845797/eletricista-i",
    "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
    "codigo_http": null,
-   "tentativas": 1,
-   "primeira_falha_em": "2026-12-08T07:37:34+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:37:34+00:00",
+   "tentativas": 3,
+   "primeira_falha_em": "2026-12-05T03:35:20+00:00",
+   "ultima_tentativa_em": "2026-12-09T06:07:09+00:00",
    "status_fila": "pendente"
   },
   {
-   "id": "erro-vagas-vaga-vagas-v2845994-auxiliar-de-servicos-manutencao-predial",
+   "id": "erro-vagas-vaga-vagas-v2845939-tecnico-eletricista-sr-ii",
    "fonte": "Vagas.com.br",
    "tipo": "vaga",
-   "termo": "planejador",
-   "titulo": "Auxiliar de Serviços ( Manutenção predial)",
-   "empresa": "FFM",
-   "local": "São Paulo / SP",
-   "link": "https://www.vagas.com.br/vagas/v2845994/auxiliar-de-servicos-manutencao-predial",
+   "termo": "projetos elétricos",
+   "titulo": "Tecnico Eletricista Sr II",
+   "empresa": "Lyon Engenharia",
+   "local": "Parauapebas / PA",
+   "link": "https://www.vagas.com.br/vagas/v2845939/tecnico-eletricista-sr-ii",
    "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
    "codigo_http": null,
-   "tentativas": 1,
-   "primeira_falha_em": "2026-12-08T07:43:39+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:43:39+00:00",
-   "status_fila": "pendente"
-  },
-  {
-   "id": "erro-vagas-vaga-vagas-v2846156-instrutor-de-tecnico-em-ads-analise-projetos-e-front-end-ux-ui",
-   "fonte": "Vagas.com.br",
-   "tipo": "vaga",
-   "termo": "planejador",
-   "titulo": "Instrutor de Técnico em  Ads / Analise, Projetos e Front End (ux/Ui)",
-   "empresa": "Senac RJ",
-   "local": "Nova Iguaçu / RJ",
-   "link": "https://www.vagas.com.br/vagas/v2846156/instrutor-de-tecnico-em-ads-analise-projetos-e-front-end-ux-ui",
-   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-   "codigo_http": null,
-   "tentativas": 1,
-   "primeira_falha_em": "2026-12-08T07:44:39+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:44:39+00:00",
-   "status_fila": "pendente"
-  },
-  {
-   "id": "erro-vagas-vaga-vagas-v2846187-coordenador-de-planejamento",
-   "fonte": "Vagas.com.br",
-   "tipo": "vaga",
-   "termo": "planejador",
-   "titulo": "Coordenador de Planejamento",
-   "empresa": "Confidencial",
-   "local": "Localização não informada",
-   "link": "https://www.vagas.com.br/vagas/v2846187/coordenador-de-planejamento",
-   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-   "codigo_http": null,
-   "tentativas": 1,
-   "primeira_falha_em": "2026-12-08T07:45:40+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:45:40+00:00",
-   "status_fila": "pendente"
-  },
-  {
-   "id": "erro-vagas-vaga-vagas-v2845413-professor-de-programacao-orientada-a-objetos-e-arquitetura-de-com",
-   "fonte": "Vagas.com.br",
-   "tipo": "vaga",
-   "termo": "engenheiro de projetos",
-   "titulo": "Professor de Programação Orientada a Objetos E\tarquitetura de Computadores",
-   "empresa": "Fundação Salvador Arena",
-   "local": "São Bernardo do Campo / SP",
-   "link": "https://www.vagas.com.br/vagas/v2845413/professor-de-programacao-orientada-a-objetos-e-arquitetura-de-computadores",
-   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
-   "codigo_http": null,
-   "tentativas": 1,
-   "primeira_falha_em": "2026-12-08T07:50:44+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:50:44+00:00",
+   "tentativas": 3,
+   "primeira_falha_em": "2026-12-05T03:52:40+00:00",
+   "ultima_tentativa_em": "2026-12-09T06:08:09+00:00",
    "status_fila": "pendente"
   },
   {
@@ -860,9 +703,9 @@
    "link": "https://www.vagas.com.br/vagas/v2846169/gestor-de-projetos-sp",
    "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
    "codigo_http": null,
-   "tentativas": 1,
+   "tentativas": 2,
    "primeira_falha_em": "2026-12-08T07:51:49+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:51:49+00:00",
+   "ultima_tentativa_em": "2026-12-09T05:14:29+00:00",
    "status_fila": "pendente"
   },
   {
@@ -876,9 +719,9 @@
    "link": "https://www.vagas.com.br/vagas/v2845996/gerente-de-projeto-ato-brasil",
    "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
    "codigo_http": null,
-   "tentativas": 1,
+   "tentativas": 2,
    "primeira_falha_em": "2026-12-08T07:52:49+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:52:49+00:00",
+   "ultima_tentativa_em": "2026-12-09T05:15:29+00:00",
    "status_fila": "pendente"
   },
   {
@@ -892,9 +735,9 @@
    "link": "https://www.vagas.com.br/vagas/v2845993/controle-de-documentos-ato-brasil",
    "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
    "codigo_http": null,
-   "tentativas": 1,
+   "tentativas": 2,
    "primeira_falha_em": "2026-12-08T07:55:52+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:55:52+00:00",
+   "ultima_tentativa_em": "2026-12-09T05:16:29+00:00",
    "status_fila": "pendente"
   },
   {
@@ -908,9 +751,105 @@
    "link": "https://www.vagas.com.br/vagas/v2846040/tecnico-eletricista-especialista-iii-v028136",
    "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
    "codigo_http": null,
-   "tentativas": 1,
+   "tentativas": 2,
    "primeira_falha_em": "2026-12-08T07:58:57+00:00",
-   "ultima_tentativa_em": "2026-12-08T07:58:57+00:00",
+   "ultima_tentativa_em": "2026-12-09T05:17:29+00:00",
+   "status_fila": "pendente"
+  },
+  {
+   "id": "erro-vagas-vaga-vagas-v2846311-analista-de-planejamento",
+   "fonte": "Vagas.com.br",
+   "tipo": "vaga",
+   "termo": "analista de planejamento",
+   "titulo": "Analista de Planejamento",
+   "empresa": "Confidencial",
+   "local": "Itu / SP",
+   "link": "https://www.vagas.com.br/vagas/v2846311/analista-de-planejamento",
+   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+   "codigo_http": null,
+   "tentativas": 1,
+   "primeira_falha_em": "2026-12-09T05:23:32+00:00",
+   "ultima_tentativa_em": "2026-12-09T05:23:32+00:00",
+   "status_fila": "pendente"
+  },
+  {
+   "id": "erro-vagas-vaga-vagas-v2846218-auxiliar-tecnico-em-planejamento",
+   "fonte": "Vagas.com.br",
+   "tipo": "vaga",
+   "termo": "planejamento e controle",
+   "titulo": "Auxiliar Técnico em Planejamento",
+   "empresa": "DOME Serviços Integrados",
+   "local": "São João da Barra / RJ",
+   "link": "https://www.vagas.com.br/vagas/v2846218/auxiliar-tecnico-em-planejamento",
+   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+   "codigo_http": null,
+   "tentativas": 1,
+   "primeira_falha_em": "2026-12-09T05:37:39+00:00",
+   "ultima_tentativa_em": "2026-12-09T05:37:39+00:00",
+   "status_fila": "pendente"
+  },
+  {
+   "id": "erro-vagas-vaga-vagas-v2846279-planejador-de-atendimento-servicos-i-campo-novo-do-parecis-mt",
+   "fonte": "Vagas.com.br",
+   "tipo": "vaga",
+   "termo": "planejador",
+   "titulo": "Planejador de Atendimento Servicos I (CAMPO Novo do Parecis-Mt)",
+   "empresa": "Sotreq AGRO",
+   "local": "Campo Novo do Parecis / MT",
+   "link": "https://www.vagas.com.br/vagas/v2846279/planejador-de-atendimento-servicos-i-campo-novo-do-parecis-mt",
+   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+   "codigo_http": null,
+   "tentativas": 1,
+   "primeira_falha_em": "2026-12-09T05:51:51+00:00",
+   "ultima_tentativa_em": "2026-12-09T05:51:51+00:00",
+   "status_fila": "pendente"
+  },
+  {
+   "id": "erro-vagas-vaga-vagas-v2846247-associado-controle-de-qualidade-iii-microbiologia",
+   "fonte": "Vagas.com.br",
+   "tipo": "vaga",
+   "termo": "gestão de projetos",
+   "titulo": "Associado Controle de Qualidade III (Microbiologia)",
+   "empresa": "Kenvue",
+   "local": "São José dos Campos / SP",
+   "link": "https://www.vagas.com.br/vagas/v2846247/associado-controle-de-qualidade-iii-microbiologia",
+   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+   "codigo_http": null,
+   "tentativas": 1,
+   "primeira_falha_em": "2026-12-09T06:05:04+00:00",
+   "ultima_tentativa_em": "2026-12-09T06:05:04+00:00",
+   "status_fila": "pendente"
+  },
+  {
+   "id": "erro-vagas-vaga-vagas-v2846238-professor-de-mecanica",
+   "fonte": "Vagas.com.br",
+   "tipo": "vaga",
+   "termo": "engenheiro de manutenção",
+   "titulo": "Professor de Mecânica",
+   "empresa": "Fundação Salvador Arena",
+   "local": "São Bernardo do Campo / SP",
+   "link": "https://www.vagas.com.br/vagas/v2846238/professor-de-mecanica",
+   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+   "codigo_http": null,
+   "tentativas": 1,
+   "primeira_falha_em": "2026-12-09T06:16:14+00:00",
+   "ultima_tentativa_em": "2026-12-09T06:16:14+00:00",
+   "status_fila": "pendente"
+  },
+  {
+   "id": "erro-vagas-vaga-vagas-v2846233-banco-de-talentos-porta-de-entrada-em-engenharia-eletrica-automot",
+   "fonte": "Vagas.com.br",
+   "tipo": "vaga",
+   "termo": "trainee engenharia",
+   "titulo": "Banco de Talentos – Porta de Entrada em Engenharia Elétrica Automotiva",
+   "empresa": "Zeentech",
+   "local": "Betim / MG",
+   "link": "https://www.vagas.com.br/vagas/v2846233/banco-de-talentos-porta-de-entrada-em-engenharia-eletrica-automotiva",
+   "erro": "Falha ao consultar detalhe da vaga (sem resposta)",
+   "codigo_http": null,
+   "tentativas": 1,
+   "primeira_falha_em": "2026-12-09T06:36:28+00:00",
+   "ultima_tentativa_em": "2026-12-09T06:36:28+00:00",
    "status_fila": "pendente"
   }
  ],
@@ -1313,7 +1252,7 @@
    "link": "https://br.linkedin.com/jobs/view/job-for-full-time-employee-%0Aanalista-de-pcm-i%0Asalvador-ba%0Afull-time-employee-at-m-dias-branco-4488399539",
    "publicada": "2026-11-10",
    "prazo": null,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-11-17-nexdom-healthtech-analista-de-projetos",
@@ -1436,7 +1375,7 @@
    "link": "https://br.linkedin.com/jobs/view/t%C3%A9cnico-de-planejamento-at-logma-engenharia-4490892849",
    "publicada": "2026-11-18",
    "prazo": null,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-11-18-priner-tecnico-de-planejamento",
@@ -1484,7 +1423,7 @@
    "link": "https://br.linkedin.com/jobs/view/coordenador-de-or%C3%A7amento-at-grupo-alves-da-cunha-4490151590",
    "publicada": "2026-11-16",
    "prazo": null,
-   "visto_em": "2026-12-07",
+   "visto_em": "2026-12-09",
    "requisitos": {
     "tenho": [
      "Orçamento e custos"
@@ -1505,7 +1444,7 @@
    "link": "https://br.linkedin.com/jobs/view/gerente-de-projetos-sap-s4hana-at-jobbol-4492046596",
    "publicada": "2026-11-18",
    "prazo": null,
-   "visto_em": "2026-12-07",
+   "visto_em": "2026-12-09",
    "requisitos": {
     "tenho": [
      "SAP"
@@ -1526,7 +1465,7 @@
    "link": "https://cientecaceleradora.vagas.solides.com.br/vaga/954909",
    "publicada": "2026-11-17",
    "prazo": "2026-12-19",
-   "visto_em": "2026-12-08",
+   "visto_em": "2026-12-09",
    "requisitos": {
     "conferir": [
      "Disponibilidade para viagens"
@@ -1611,7 +1550,7 @@
    "link": "https://br.linkedin.com/jobs/view/banco-de-talentos-eletricista-de-linha-viva-transmiss%C3%A3o-i-ba-at-grupo-energisa-4493159304",
    "publicada": "2026-11-22",
    "prazo": null,
-   "visto_em": "2026-12-07"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-11-24-deroyque-it-e-consultoria-empr-gestor-de-projetos-de-telecom-remoto",
@@ -1627,7 +1566,7 @@
    "link": "https://deroyque.vagas.solides.com.br/vaga/956811",
    "publicada": "2026-11-23",
    "prazo": "2026-12-31",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-11-24-jobbol-engenheiro-de-gestao-de-projetos-e-desem",
@@ -1643,7 +1582,7 @@
    "link": "https://br.linkedin.com/jobs/view/engenheiro-de-gest%C3%A3o-de-projetos-e-desempenho-bi-at-jobbol-4493667364",
    "publicada": "2026-11-23",
    "prazo": null,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-11-24-kordsa-gestor-a-de-contratos",
@@ -1659,7 +1598,7 @@
    "link": "https://kordsa.gupy.io/job/eyJqb2JJZCI6MTI5MTc3NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "publicada": "2026-11-24",
    "prazo": "2026-12-15",
-   "visto_em": "2026-12-08",
+   "visto_em": "2026-12-09",
    "requisitos": {
     "tenho": [
      "SAP"
@@ -1713,7 +1652,7 @@
    "link": "https://br.linkedin.com/jobs/view/assistente-de-custos-e-or%C3%A7amentos-at-tqc-4489029321",
    "publicada": "2026-11-11",
    "prazo": null,
-   "visto_em": "2026-12-07",
+   "visto_em": "2026-12-09",
    "requisitos": {
     "tenho": [
      "Orçamento e custos"
@@ -1734,7 +1673,7 @@
    "link": "https://www.catho.com.br/vagas/analista-de-processos-e-negocios-ii-planejamento-programacao-acompanhamento-e-controle-das-atividades-produtivas/39048886",
    "publicada": "2026-10-29",
    "prazo": null,
-   "visto_em": "2026-12-08",
+   "visto_em": "2026-12-09",
    "requisitos": {
     "salario": {
      "min": 3000,
@@ -1758,7 +1697,7 @@
    "link": "https://www.catho.com.br/vagas/apontador-de-obras/39214258",
    "publicada": "2026-11-10",
    "prazo": null,
-   "visto_em": "2026-12-08",
+   "visto_em": "2026-12-09",
    "requisitos": {
     "salario": {
      "min": 2000,
@@ -1782,7 +1721,7 @@
    "link": "https://www.catho.com.br/vagas/analista-jr.-de-gestao-de-obras-fotovoltaicas/39308996",
    "publicada": "2026-11-17",
    "prazo": null,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-11-24-empresa-confidencial-coordenador-de-obras",
@@ -1798,7 +1737,7 @@
    "link": "https://www.catho.com.br/vagas/coordenador-de-obras/39340416",
    "publicada": "2026-11-19",
    "prazo": null,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-11-26-azul-linhas-aereas-brasileiras-gerente-de-planejamento-de-manutencoes-p",
@@ -1858,7 +1797,7 @@
    "link": "https://www.empregos.com.br/vaga/12051657/engenheiro-a-de-confiabilidade-de-sites-sre-foco-em-integracao-de-sistemas-em-brasilia-df",
    "publicada": "2026-11-25",
    "prazo": null,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-11-26-jobbol-analista-de-planejamento-sap-pm",
@@ -1874,7 +1813,7 @@
    "link": "https://br.linkedin.com/jobs/view/analista-de-planejamento-sap-pm-at-jobbol-4495222003",
    "publicada": "2026-11-25",
    "prazo": null,
-   "visto_em": "2026-12-08",
+   "visto_em": "2026-12-09",
    "requisitos": {
     "tenho": [
      "SAP"
@@ -1922,7 +1861,7 @@
    "link": "https://br.linkedin.com/jobs/view/coordenador-de-planejamento-cama%C3%A7ari-at-qpc-engenharia-4495059062",
    "publicada": "2026-11-26",
    "prazo": null,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-11-27-acelen-engenheiro-a-de-planejamento-da-producao",
@@ -2002,7 +1941,7 @@
    "link": "https://www.empregos.com.br/vaga/12056636/gerente-de-gestao-de-mudancas-organizacional-change-management-projeto-sap-mrp-m-em-guarulhos-sp",
    "publicada": "2026-11-27",
    "prazo": null,
-   "visto_em": "2026-12-08",
+   "visto_em": "2026-12-09",
    "requisitos": {
     "tenho": [
      "SAP",
@@ -2027,7 +1966,7 @@
    "link": "https://www.catho.com.br/vagas/coordenador-de-planejamento/39448814",
    "publicada": null,
    "prazo": null,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-11-28-ann-myers-ea-gerente-de-implantacao-tecnologia-e-infr",
@@ -2059,7 +1998,7 @@
    "link": "https://br.linkedin.com/jobs/view/supervisor-de-manuten%C3%A7%C3%A3o-at-zamp-4493874784",
    "publicada": "2026-11-27",
    "prazo": null,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-12-01-jobbol-pratico-de-eletrica",
@@ -2132,7 +2071,7 @@
    "link": "https://br.linkedin.com/jobs/view/assistente-de-neg%C3%B3cios-%E2%80%93-gest%C3%A3o-de-custos-e-opera%C3%A7%C3%B5es-at-byd-brasil-4495170683",
    "publicada": "2026-12-02",
    "prazo": null,
-   "visto_em": "2026-12-07",
+   "visto_em": "2026-12-09",
    "requisitos": {
     "tenho": [
      "Orçamento e custos"
@@ -2153,7 +2092,7 @@
    "link": "https://bhs.gupy.io/job/eyJqb2JJZCI6MTI5NzAzNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "publicada": "2026-12-02",
    "prazo": "2027-01-30",
-   "visto_em": "2026-12-08",
+   "visto_em": "2026-12-09",
    "requisitos": {
     "tenho": [
      "Power BI"
@@ -2215,7 +2154,7 @@
    "link": "https://br.linkedin.com/jobs/view/projetista-de-redes-de-distribui%C3%A7%C3%A3o-de-energia-itabuna-ba-20100011501-at-nip-do-brasil-4495462173",
    "publicada": "2026-12-02",
    "prazo": null,
-   "visto_em": "2026-12-07"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-12-03-motiva-trilhos-tecnico-de-atendimento-manutenca",
@@ -2231,7 +2170,7 @@
    "link": "https://br.linkedin.com/jobs/view/trilhos-t%C3%A9cnico-de-atendimento-manuten%C3%A7%C3%A3o-material-rodante-at-motiva-4496951629",
    "publicada": "2026-12-02",
    "prazo": null,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-12-03-one-elevadores-supervisor-de-manutencao-bahia",
@@ -2247,7 +2186,7 @@
    "link": "https://br.linkedin.com/jobs/view/supervisor-de-manuten%C3%A7%C3%A3o-bahia-at-one-elevadores-4497822579",
    "publicada": "2026-12-02",
    "prazo": null,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-12-04-amara-nzero-brasil-analista-de-planejamento",
@@ -2263,7 +2202,7 @@
    "link": "https://br.linkedin.com/jobs/view/analista-de-planejamento-at-amara-nzero-brasil-4495741659",
    "publicada": "2026-12-03",
    "prazo": null,
-   "visto_em": "2026-12-07"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-12-04-mrv-co-eletricista",
@@ -2279,7 +2218,7 @@
    "link": "https://br.linkedin.com/jobs/view/eletricista-at-mrv-co-4498505400",
    "publicada": "2026-12-04",
    "prazo": null,
-   "visto_em": "2026-12-07"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-12-05-cyber-tools-and-solutions-ltda-gerente-de-projetos-senior",
@@ -2295,7 +2234,7 @@
    "link": "https://cybersolutions.vagas.solides.com.br/vaga/962860",
    "publicada": "2026-12-04",
    "prazo": "2026-12-25",
-   "visto_em": "2026-12-08",
+   "visto_em": "2026-12-09",
    "requisitos": {
     "tenho": [
      "Orçamento e custos"
@@ -2316,7 +2255,7 @@
    "link": "https://www.catho.com.br/vagas/tecnico-de-planejamento/39550986",
    "publicada": null,
    "prazo": null,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-12-05-n-a-consultores-associados-engenheiro-de-planejamento",
@@ -2348,7 +2287,7 @@
    "link": "https://br.linkedin.com/jobs/view/pmo-s%C3%AAnior-at-jobbol-4498861563",
    "publicada": "2026-12-05",
    "prazo": null,
-   "visto_em": "2026-12-07"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-12-05-mota-engil-eletricista-cc",
@@ -2364,7 +2303,7 @@
    "link": "https://br.linkedin.com/jobs/view/eletricista-cc-at-mota-engil-4496130848",
    "publicada": "2026-12-04",
    "prazo": null,
-   "visto_em": "2026-12-07"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-12-05-mota-engil-controlador-a-de-manutencao",
@@ -2380,7 +2319,7 @@
    "link": "https://br.linkedin.com/jobs/view/controlador-a-de-manuten%C3%A7%C3%A3o-at-mota-engil-4496138578",
    "publicada": "2026-12-04",
    "prazo": null,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-12-06-empresa-confidencial-analista-de-manutencao-de-areas-verdes-s",
@@ -2412,7 +2351,7 @@
    "link": "https://br.linkedin.com/jobs/view/planejador-at-jobbol-4498940777",
    "publicada": "2026-12-06",
    "prazo": null,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-12-08-manpower-analista-de-planejamento-de-producao-jr",
@@ -2428,7 +2367,7 @@
    "link": "https://www.catho.com.br/vagas/analista-de-planejamento-de-producao-jr./39588767",
    "publicada": null,
    "prazo": null,
-   "visto_em": "2026-12-08",
+   "visto_em": "2026-12-09",
    "requisitos": {
     "salario": {
      "min": 5772,
@@ -2452,7 +2391,7 @@
    "link": "https://br.linkedin.com/jobs/view/analista-de-pcm-planejamento-e-controle-de-materiais-at-byd-brasil-4496830904",
    "publicada": "2026-12-08",
    "prazo": null,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "2026-12-08-jobbol-gerente-de-manutencao",
@@ -2468,7 +2407,39 @@
    "link": "https://br.linkedin.com/jobs/view/gerente-de-manuten%C3%A7%C3%A3o-at-jobbol-4496856054",
    "publicada": "2026-12-08",
    "prazo": null,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "2026-12-09-cccc-second-harbor-brazil-enge-tecnico-de-qsms-gestao-obrasoft",
+   "data": "2026-12-09",
+   "titulo": "TÉCNICO DE QSMS-(GESTÃO OBRASOFT).",
+   "empresa": "CCCC SECOND HARBOR BRAZIL ENGENHARIA LTDA",
+   "local": "Salvador, BA",
+   "modalidade": "Modalidade a confirmar",
+   "score": 49,
+   "motivo": "Gestão de projetos, Salvador/RMS, modalidade a confirmar, nível técnico",
+   "fonte": "LinkedIn",
+   "area": "Gestão de projetos",
+   "link": "https://br.linkedin.com/jobs/view/t%C3%A9cnico-de-qsms-gest%C3%A3o-obrasoft-at-cccc-second-harbor-brazil-engenharia-ltda-4497486804",
+   "publicada": "2026-12-08",
+   "prazo": null,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "2026-12-09-jobbol-orcamentista-senior",
+   "data": "2026-12-09",
+   "titulo": "Orçamentista Sênior",
+   "empresa": "Jobbol",
+   "local": "Camaçari, BA",
+   "modalidade": "Modalidade a confirmar",
+   "score": 51,
+   "motivo": "Planejamento e controle, Salvador/RMS, modalidade a confirmar, nível acima do perfil",
+   "fonte": "LinkedIn",
+   "area": "Planejamento e controle",
+   "link": "https://br.linkedin.com/jobs/view/or%C3%A7amentista-s%C3%AAnior-at-jobbol-4500074759",
+   "publicada": "2026-12-09",
+   "prazo": null,
+   "visto_em": "2026-12-09"
   }
  ]
 }
