@@ -151016,5 +151016,72 @@
 "modalidade": "remoto",
 "visto_em": "2026-12-25",
 "link": "https://www.linkedin.com/jobs/view/project-manager-at-headwaters-construction-company-4505632060"
+},
+"analista-financeiro|jf-prado": {
+"titulo": "Analista Financeiro",
+"empresa": "JF PRADO",
+"fonte": "Catho",
+"status": "fora da área",
+"score": null,
+"local": "Salvador",
+"modalidade": "?",
+"visto_em": "2026-12-26",
+"link": "https://www.catho.com.br/vagas/analista-financeiro/39313735"
+},
+"assistente-administrativo|ast-consultoria": {
+"titulo": "Assistente Administrativo",
+"empresa": "AST CONSULTORIA",
+"fonte": "Catho",
+"status": "fora da área",
+"score": null,
+"local": "São Paulo",
+"modalidade": "?",
+"visto_em": "2026-12-26",
+"link": "https://www.catho.com.br/vagas/assistente-administrativo/39773722"
+},
+"assistente-administrativo|brz-fire-solucao-contra-incendio": {
+"titulo": "Assistente Administrativo",
+"empresa": "BRZ FIRE SOLUÇÃO CONTRA INCÊNDIO",
+"fonte": "Catho",
+"status": "fora da área",
+"score": null,
+"local": "Guarulhos",
+"modalidade": "?",
+"visto_em": "2026-12-26",
+"link": "https://www.catho.com.br/vagas/assistente-administrativo/38998008"
+},
+"assistente-de-planejamento-engenharia|lcs-engenharia": {
+"titulo": "Assistente de Planejamento Engenharia",
+"empresa": "LCS ENGENHARIA",
+"fonte": "Catho",
+"status": "Descartada (anúncio antigo)",
+"score": null,
+"local": "Suzano",
+"modalidade": "?",
+"visto_em": "2026-12-26",
+"link": "https://www.catho.com.br/vagas/assistente-de-planejamento-engenharia/39200923",
+"motivo": "Publicada há 46 dias"
+},
+"engineer-production-planning-iv|axiom-space": {
+"titulo": "Engineer, Production Planning IV",
+"empresa": "Axiom Space",
+"fonte": "LinkedIn",
+"status": "fora da área",
+"score": null,
+"local": "Houston, Texas, Estados Unidos",
+"modalidade": "remoto",
+"visto_em": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/engineer-production-planning-iv-at-axiom-space-4487795939"
+},
+"superintendent|adolfson-peterson-construction": {
+"titulo": "Superintendent",
+"empresa": "Adolfson & Peterson Construction",
+"fonte": "LinkedIn",
+"status": "fora da área",
+"score": null,
+"local": "Alexandria, Museu de Arte Moderna da Louisiana, Estados Unidos",
+"modalidade": "remoto",
+"visto_em": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/superintendent-at-adolfson-peterson-construction-4446968719"
 }
 }
